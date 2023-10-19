@@ -146,7 +146,7 @@ Enable/Disable receving a message when you throw an item or Loyalty Trident in t
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-For information the Map is not finished yet, there are some things that are not working and finished, later I put the list of all Datapacks of the Map and the list of all Islands, Bosses, Dimensions and Biomes of the Map.
+For information, the Map isn't finished yet, there are some things that don't work and aren't finished yet, later I'll make a list of all Datapacks of the Map and what they do.
 
 You can join the (French) Discord Server of the Map and give me some suggestions, rate the Map, see more screens and more :
 [[​Minecraft Map 1.20 - SkyBlock Adventure - FR]](https://discord.com/invite/R53SRSnYGp)
