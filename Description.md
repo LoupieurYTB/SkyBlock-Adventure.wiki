@@ -30,27 +30,54 @@ go to each island in the Dark Realm and then go to a location on the island to b
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
+**Goals**
+
+- Make a Cobblestone Generator
+- Get Emerald
+- Explore all islands
+- Get a full enchanted equipement
+- Go to the **Nether**
+- Kill the **Nether Burner**
+- Kill the **Wither**
+- Make a beacon
+- Go to the **End**
+- Kill the **Ender Dragon**
+- Go to the End Boat
+- Kill the **Ender Conqueror**
+- Kill a second time the **Ender Dragon**
+- Go to the **Corrupted World**
+- Kill the **Corruptor Devastator**
+- Kill the **Degeneration Overlord**
+- Go to the **Dark Realm**
+- Obtain as much Emerald as possible
+- Obtain all avalable Heads
+- Be the most powerfull of **SkyBlock Adventure**
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 **Credits**
 
-**Creator of the Map**
+**Creator of the Map :**
 
 **Minecraft username	|	Discord username**
 Loupieur	                        **|**	Loupieur
 
-**What is the Creator of the Map ?**
+What is the Creator of the Map ?
+
 The Creator of the Map is the one who created the World itself, the one who invited people to help him make the Map, the one who has the Minecraft Server to make the Map with several people, the one who decides everything for the Map.
 
-**Makers of the Map**
+**Makers of the Map :**
 
 **Minecraft usernames	|	Discord usernames**
 Loupieur	                        **|**	Loupieur
 Buinggamer	                **|**	Buinggamer
 po33		                **|**	moder309
 
-**What are the Makers of the Map ?**
+What are the Makers of the Map ?
+
 The Makers of the Map are the ones who built the things of the Map.
 
-**Testers of the Map**
+**Testers of the Map :**
 
 **Minecraft usernames	|	Discord usernames**
 Loupieur	                        **|**	Loupieur
@@ -61,7 +88,8 @@ _ThatPolarBear\_	        **|**	SEWSHIIIII
 Cidroux	                        **|**	Cidroux
 Scordal	                        **|**	Scordal
 
-**What are the Testers of the Map ?**
+What are the Testers of the Map ?
+
 The Testers of the Map are those who have already played the Map in the test version, before it is completely finished.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
@@ -93,8 +121,7 @@ Use "Armor Stands with arms" Texture Pack if you have put the "Armor Stands with
 **Commands**
 
 `trigger is` :
-Teleport you on the starting island
-(in Overworld | X : 0 | Y : 0 | Z : 0)
+Teleport you on the starting island _(in Overworld | X : 0 | Y : 0 | Z : 0)_
 
 `trigger give_back_fallen_in_void_things` :
 Enable/Disable the functionality to pickup back your items or Loyalty Tridents fallen into the void
