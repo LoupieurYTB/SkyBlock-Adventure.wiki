@@ -153,7 +153,6 @@ You can join the (French) Discord Server of the Map and give me some suggestions
 
 
 **[[DOWNLOAD MAP]](https://www.planetminecraft.com/project/skyblock-adventure-5927966/download/worldmap)**
-
 [**[DOWNLOAD OPTIONNALS DATAPACKS AND TEXTURE PACKS]**](https://github.com/LoupieurYTB/SkyBlock-Adventure/files/13113563/SkyBlock.Adventure.-.Optional.Datapacks.and.Texture.Packs.zip)
 
 
