@@ -16,17 +16,17 @@ On certain islands, you can find chests with items to collect, and there are isl
 
 **How to play to the Map**
 
-You need to go to some Overworld's islands to collect some of the End Portal Frame required to go to the End ;
+**Step 1 :** You need to go to some Overworld's islands to collect some of the End Portal Frame required to go to the End.
 
-Then go to the Nether, there's an abandoned portal on an island which you can repair and use, go to all the islands to get another set of End Portal Frames, then go to the dungeon of the boss Nether Burner, then to the boss room face the boss, get the last End Portal Frames in a chest in the dungeon ;
+**Step 2 :** Then go to the Nether, there's an portal ruin on an island which you can repair and use, go to all the islands to get another part of the End Portal Frames, then go to the Nether Burner boss dungeon, then to the boss room confront the boss to get the last 2 End Portal Frames.
 
-make an End portal wherever you want, then go to the End, kill the Ender Dragon, then go to the End ship following where the Lodestone Compass points, then go to the Ender Conqueror boss dungeon, then go to the boss floor and kill the boss to unlock a portal that will lead you to a new dimension, the Corrupted World ;
+**Step 3 :** Make an End portal wherever you want, then go to the End, kill the Ender Dragon, then go to the End ship following where the Lodestone Compass points, then go to the Ender Conqueror boss dungeon, then go to the boss floor and kill the boss to unlock a portal next to the dungeon that will lead you to a new dimension, the Corrupted World.
 
-then go to each Corrupted World island to pick up special items, but the mobs in this dimension are more powerful, then go to the island with the Mega Ravagers and go to the very top of the island and pick up the Lodestone Compass which points to the next dungeon, that of the Corruptor Devastator boss, which is even more powerful than the other 2 bosses, go to this donjo, then to the boss room and kill the boss using the special items collected on the various islands of the dimension, which are powerful enough to beat the boss more easily than with basic weapons, then in a chest collect the Lodestone Compass which points to the next dungeon of another boss, the Degeneration Overlord, which is even more powerful than the other 3, it is very long and complicated to beat ;
+**Step 4 :** Go to each Corrupted World island to pick up special items, but the mobs in this dimension are more powerful, then go to the island with the Mega Ravagers and go to the very top of the island and pick up the Lodestone Compass which points to the next dungeon, that of the Corruptor Devastator boss, which is even more powerful than the other 2 bosses, go to this donjo, then to the boss room and kill the boss using the special items collected on the various islands of the dimension, which are powerful enough to beat the boss more easily than with basic weapons, then in a chest collect the Lodestone Compass which points to the next dungeon of another boss, the Degeneration Overlord, which is even more powerful than the other 3, it is very long and complicated to beat.
 
-go to the Degeneration Overlord dungeon island, break the 4 crystals (orange, yellow and grey) on the 4 corners of the island ring, then kill the Degeneration Overlord's Door Guard, or kill him before breaking the crystals, the order changes nothing, then you'll have access to the Degeneration Overlord dungeon, kill all the guards on each floor to gain access to the next floors, then go to the boss floor and kill the boss, then exit the dungeon and jump into the void, when you're at Y -500, don't do it before killing the boss or you'll die of the void, then you'll be in a new dimension, the Dark Realm ;
+**Step 5 :** Go to the Degeneration Overlord dungeon island, break the 4 crystals (orange, yellow and grey) on the 4 corners of the island ring, then kill the Degeneration Overlord's Door Guard, or kill him before breaking the crystals, the order changes nothing, then you'll have access to the Degeneration Overlord dungeon, kill all the guards on each floor to gain access to the next floors, then go to the boss floor and kill the boss, then exit the dungeon and jump into the void, when you're at Y -500, don't do it before killing the boss or you'll die of the void, then you'll be in a new dimension, the Dark Realm.
 
-go to each island in the Dark Realm and then go to a location on the island to be teleported to a challenge, each island has a different challenge, there may be a jump, a maze, a thimble etc... As in the servers and maps mini-games, each time you complete a mini-game you'll be given a key. Go from island to island until you reach the manor island of the latest boss, The Death, then use a key to remove a layer of bedrock blocking the entrance to the manor, then go to the boss room and kill the boss, but he'll be even more powerful than the other 4, He'll be able to perform attacks related to death and souls, he can suck out your soul and kill you instantly no matter what your stuff and effects are, to counter this you'll have to get behind Tinted Glass and the net that sucks out your soul will be blocked, you'll still have a little time to hide behind Tinted Glass until your soul is sucked out and you die. When you've killed all the bosses, and especially the very last one, you'll have finished the Map, and by killing the boss The Death you'll get a trophy that lets you get more loots by killing mobs or blocks, the trophy has the power of several special items, so even if you've finished the Map, you can still play if you want, like building or other things.
+**Step 6 :** Go to each island in the Dark Realm and then go to a location on the island to be teleported to a challenge, each island has a different challenge, there may be a jump, a maze, a thimble etc... As in the servers and maps mini-games, each time you complete a mini-game you'll be given a key. Go from island to island until you reach the manor island of the latest boss, The Death, then use a key to remove a layer of Bedrock blocking the entrance to the manor, then go to the boss room and kill the boss, but he'll be even more powerful than the other 4, He'll be able to perform attacks related to death and souls, he can suck out your soul and kill you instantly no matter what your stuff and effects are, to counter this you'll have to get behind Tinted Glass and the net that sucks out your soul will be blocked, you'll still have a little time to hide behind Tinted Glass until your soul is sucked out and you die. When you've killed all the bosses, and especially the very last one, you'll have finished the Map, and by killing the boss The Death you'll get a trophy that lets you get more loots by killing mobs or blocks, the trophy has the power of several special items, so even if you've finished the Map, you can still play if you want, like building or other things.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -51,6 +51,7 @@ go to each island in the Dark Realm and then go to a location on the island to b
 - Go to the **Dark Realm**
 - Obtain as much Emerald as possible
 - Obtain all avalable Heads
+- Obtain all Music Discs
 - Be the most powerfull of **SkyBlock Adventure**
 
 --------------------------------------------------------------------------------------------------------------------------------------------
@@ -131,6 +132,9 @@ Enable/Disable receiving a message when you rejoin the Map
 
 `trigger thrown_things_return_message` :
 Enable/Disable receving a message when you throw an item or Loyalty Trident in the void
+
+`function skyblock_adventure:display_deaths_counter` :
+_(For admins)_ Display/Hide the deaths counter for all players
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
