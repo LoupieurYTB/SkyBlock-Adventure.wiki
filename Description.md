@@ -147,6 +147,7 @@ It's the Datapack made just for the Map for the dimensions, the biomes, the boss
 **Fun Items**
 _(By [Loupieur](https://github.com/member/loupieur))_
 [[​Link of the Datpack]](https://github.com/data-pack/fun-items)
+_[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
 Add several Fun Items that can be used to make certain things or items that can be placed on the ground like a block, it's a good Datapack for Maps with combat but it's not really made for normal survival, unless there are more powerful special mobs.
 
 **More Crafts**
@@ -157,11 +158,13 @@ Add lots of crafts that should be in the game, like crafts that have been remove
 **Infinity Gauntlet**
 _(By [KNKevin](https://github.com/member/knkevin))_
 [[​Link of the Datapack]](https://github.com/data-pack/infinity-gauntlet-5286070)
+_[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
 Add the Infinity Gauntlet/Thanos Gauntlet, allows when placed in the secondary hand to select a toolbar slot to select an Infinity Gauntlet stone.The Datapack has been modified for the Map to make certain stones unusable on certain mobs, to remove the team mind color used by the Mind stone, to change the gamerules with the Time stone to make it more logical, and to remove the means of crafting the Infinity Gauntlet so that it has to be picked up from a boss in the SkyBlock Adventure Map.
 
 **Blocks do damages**
 _(By [Loupieur](https://github.com/member/loupieur))_
 [[​Link of the Datapack]](https://github.com/data-pack/blocks-do-damages)
+_[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
 Add a realistic touch to some of the blocks of the game by making them do damages, Stonecutters, Rose Bushes, Torches and Soul Torches and Pointed Dripstones do damage, Stonecutters do a lot of damage, Rose Bushes do damage only when you move in them, Iron Golems take about 70% less damage with Stonecutters, Rose Bushes and Pointed Dripstone.
 
 **AFK Protection**
