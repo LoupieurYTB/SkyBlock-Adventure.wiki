@@ -30,7 +30,7 @@ On certain islands, you can find chests with items to collect, and there are isl
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-**Goals**
+**List of Goals**
 
 - Make a Cobblestone Generator
 - Get Emerald
@@ -138,6 +138,74 @@ _(For admins)_ Display/Hide the deaths counter for all players
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
+**List of Datapacks**
+
+**SkyBlock Adventure**
+_(By [Loupieur](https://github.com/member/loupieur))_
+It's the Datapack made just for the Map for the dimensions, the biomes, the bosses, the commands and other features.
+
+**Fun Items**
+_(By [Loupieur](https://github.com/member/loupieur))_
+[[​Link of the Datpack]](https://github.com/data-pack/fun-items)
+Add several Fun Items that can be used to make certain things or items that can be placed on the ground like a block, it's a good Datapack for Maps with combat but it's not really made for normal survival, unless there are more powerful special mobs.
+
+**More Crafts**
+_(By [Loupieur](https://github.com/member/loupieur))_
+[[​Link of the Datpack]](https://github.com/data-pack/fun-items)
+Add lots of crafts that should be in the game, like crafts that have been removed, or logical, useful crafts... It's the best Datapack for crafts.
+
+**Infinity Gauntlet**
+_(By [KNKevin](https://github.com/member/knkevin))_
+[[​Link of the Datapack]](https://github.com/data-pack/infinity-gauntlet-5286070)
+Add the Infinity Gauntlet/Thanos Gauntlet, allows when placed in the secondary hand to select a toolbar slot to select an Infinity Gauntlet stone.The Datapack has been modified for the Map to make certain stones unusable on certain mobs, to remove the team mind color used by the Mind stone, to change the gamerules with the Time stone to make it more logical, and to remove the means of crafting the Infinity Gauntlet so that it has to be picked up from a boss in the SkyBlock Adventure Map.
+
+**Blocks do damages**
+_(By [Loupieur](https://github.com/member/loupieur))_
+[[​Link of the Datapack]](https://github.com/data-pack/blocks-do-damages)
+Add a realistic touch to some of the blocks of the game by making them do damages, Stonecutters, Rose Bushes, Torches and Soul Torches and Pointed Dripstones do damage, Stonecutters do a lot of damage, Rose Bushes do damage only when you move in them, Iron Golems take about 70% less damage with Stonecutters, Rose Bushes and Pointed Dripstone.
+
+**AFK Protection**
+_(By [TheRedLion_](https://github.com/member/theredlion_) edited by [Loupieur](https://github.com/member/loupieur))_
+[[Link of the Datapack]](https://github.com/data-pack/afk-protection-6078935)
+Allows to put you in AFK Mode, which makes you invincible and prevents mobs from pushing you out of the way so you can relax when you're not there. When you're in combat (taking damage or attacking a mob), by default you have to wait 30 seconds before you can go back into AFK Mode, and when you don't move automatically, by default you'll be in AFK Mode after 30 seconds.
+
+**Dropped Items Glow**
+_(**Edited :** To optimize Datapack for version 1.19.4+)_
+Makes all items thrown by a player luminous, so you know which items are loots and which belong to a player.
+
+**Better Bosses**
+_(By [CodingLegend0100](https://github.com/member/codinglegend0100))_
+[[Link of the Datapack]](https://github.com/data-pack/better-bosses)
+Makes the Ender Dragon more complicated and time-consuming to defeat, it has 4 phases, it can make Dragon Fireballs appear everywhere and make End Crytals reappear.
+
+**Elytra Durability Warning**
+_(By [Oglop](https://github.com/member/oglop))_
+[[Link of the Datapack]](https://github.com/data-pack/elytra-armour-low-durability-warning)
+_(**Edited :** For only be alerted to durability of Elytra)_
+We'll be alerting you when our Elytra is equipped with more durability to prevent it from breaking without warning, falling over and dying.
+
+**Armored Elytra**
+_(By [Grant Gryczan](https://github.com/member/grant_gryczan))_
+[[Link of the Datapack]](https://github.com/data-pack/armored-elytra)
+Combine any breastplate with a pair of Elytra, putting all the attributes and enchantments of the breastplate into the Elytra. Throw a breastplate and Elytra onto an Anvil to combine them, and throw Elytra combined with a breastplate onto a Grindstone to separate the Elytra from the breastplate.
+
+**Better removing enchantments**
+_(By [Dadacx](https://github.com/member/dadacx))_
+[[Link of the Datapack]](https://github.com/data-pack/better-removing-enchantments)
+Removes all enchantments from an item by throwing it onto a Grindstone with a book to put all enchantments into the book.
+
+**Undespawnable Named Items**
+_(By [MukiTanuki](https://github.com/member/mukitanuki))_
+[[Link of the Datapack]](https://github.com/data-pack/undespawnable-named-items-datapack)
+Prevents renamed items from dispawning.
+
+**Damage Icons**
+_(By [User is sus](https://github.com/member/user_is_sus))_
+[[Link of the Datapack]](https://github.com/data-pack/damage-icons)
+Displays the amount of damage inflicted on a mob being attacked. Displays the amount of damage inflicted around the mob being attacked, and if attacked from a distance, displays the amount of damage inflicted in the action bar.
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 **/!\\ Warning /!\\**
 
 /!\ Do not play the Map with the "Essentials" plugin on the Server you are playing on, Teleporters and effects given only in a certain dimension might not work. /!\
@@ -150,7 +218,7 @@ _(For admins)_ Display/Hide the deaths counter for all players
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-For information, the Map isn't finished yet, there are some things that don't work and aren't finished yet, later I'll make a list of all Datapacks of the Map and what they do.
+For information, the Map isn't finished yet, there are some things that don't work and aren't finished yet.
 
 You can join the (French) Discord Server of the Map and give me some suggestions, rate the Map, see more screens and more :
 [[​Minecraft Map 1.20 - SkyBlock Adventure - FR]](https://discord.com/invite/R53SRSnYGp)
