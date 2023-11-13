@@ -97,7 +97,7 @@ The Testers of the Map are those who have already played the Map in the test ver
 
 **Download**
 
-**Step 1 :** Open the "`SkyBlock Adventure - Map - 1.20.ZIP`"
+**Step 1 :** Open the "`SkyBlock Adventure - Map - 1.20.ZIP`"\n
 **Step 2 :** Open the "`SkyBlock Adventure.ZIP`" of the "`SkyBlock Adventure - Map - 1.20.ZIP`"
 **Step 3 :** Open the "`SkyBlock Adventure.RAR`" of the "`SkyBlock Adventure.ZIP`" (can only be open with [WinRAR](https://www.win-rar.com/start.html?&L=10) or [7-Zip﻿](https://www.7-zip.org/download.html))
 **Step 4 :** Deposit the "`SkyBlock Adventure`" folder (of the "`SkyBlock Adventure.ZIP`" file and of the "`SkyBlock Adventure.RAR`" file) to the "`.minecraft/saves`" Minecraft folder (do Windows + R and put "%appdata%" then open the "`.minecraft`" folder)
