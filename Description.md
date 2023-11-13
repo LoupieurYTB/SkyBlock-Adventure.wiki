@@ -159,7 +159,8 @@ Add lots of crafts that should be in the game, like crafts that have been remove
 _(By [KNKevin](https://github.com/member/knkevin))_
 [[​Link of the Datapack]](https://github.com/data-pack/infinity-gauntlet-5286070)
 _[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
-Add the Infinity Gauntlet/Thanos Gauntlet, allows when placed in the secondary hand to select a toolbar slot to select an Infinity Gauntlet stone.The Datapack has been modified for the Map to make certain stones unusable on certain mobs, to remove the team mind color used by the Mind stone, to change the gamerules with the Time stone to make it more logical, and to remove the means of crafting the Infinity Gauntlet so that it has to be picked up from a boss in the SkyBlock Adventure Map.
+_(**Edited for the Map :** The Infinity Gauntlet/Thanos Gauntlet can&#39;t be made and the power of Time doesn&#39;t affect the boss Degeneration Overlord and his guards/body guards/door guard, the power of Reality turns Creepers into TNT, the power of Time also changes gamerules to stop certain things, the color of the team mind of the power of Mind is set to the default color instead of yellow)_
+Add the Infinity Gauntlet/Thanos Gauntlet, allows when placed in the secondary hand to select a toolbar slot to select an Infinity Gauntlet stone.
 
 **Blocks do damages**
 _(By [Loupieur](https://github.com/member/loupieur))_
@@ -173,7 +174,7 @@ _(By [TheRedLion_](https://github.com/member/theredlion_) edited by [Loupieur](h
 Allows to put you in AFK Mode, which makes you invincible and prevents mobs from pushing you out of the way so you can relax when you're not there. When you're in combat (taking damage or attacking a mob), by default you have to wait 30 seconds before you can go back into AFK Mode, and when you don't move automatically, by default you'll be in AFK Mode after 30 seconds.
 
 **Dropped Items Glow**
-_(**Edited :** To optimize Datapack for version 1.19.4+)_
+_(**Edited for the Map :** To optimize Datapack for version 1.19.4+)_
 Makes all items thrown by a player luminous, so you know which items are loots and which belong to a player.
 
 **Better Bosses**
@@ -184,7 +185,7 @@ Makes the Ender Dragon more complicated and time-consuming to defeat, it has 4 p
 **Elytra Durability Warning**
 _(By [Oglop](https://github.com/member/oglop))_
 [[Link of the Datapack]](https://github.com/data-pack/elytra-armour-low-durability-warning)
-_(**Edited :** For only be alerted to durability of Elytra)_
+_(**Edited for the Map :** For only be alerted to durability of Elytra)_
 We'll be alerting you when our Elytra is equipped with more durability to prevent it from breaking without warning, falling over and dying.
 
 **Armored Elytra**
