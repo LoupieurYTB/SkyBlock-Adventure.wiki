@@ -1,4 +1,4 @@
-**SkyBlock Adventure** is a Map for the version **1.20** of Minecraft.
+**SkyBlock Adventure** is a Map for the version **1.20+** of Minecraft.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -146,13 +146,13 @@ It's the Datapack made just for the Map for the dimensions, the biomes, the boss
 
 **Fun Items**
 _(By [Loupieur](https://www.planetminecraft.com/member/loupieur))_
-[[​Link of the Datpack]](https://www.planetminecraft.com/data-pack/fun-items)
+[[​Link of the Datapack]](https://www.planetminecraft.com/data-pack/fun-items)
 _[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
 Add several Fun Items that can be used to make certain things or items that can be placed on the ground like a block, it's a good Datapack for Maps with combat but it's not really made for normal survival, unless there are more powerful special mobs.
 
 **More Crafts**
 _(By [Loupieur](https://www.planetminecraft.com/data-pack/more-crafts))_
-[[​Link of the Datpack]](https://github.com/data-pack/fun-items)
+[[​Link of the Datapack]](https://github.com/data-pack/fun-items)
 Add lots of crafts that should be in the game, like crafts that have been removed, or logical, useful crafts... It's the best Datapack for crafts.
 
 **Infinity Gauntlet**
@@ -225,7 +225,7 @@ Displays the amount of damage inflicted on a mob being attacked. Displays the am
 For information, the Map isn't finished yet, there are some things that don't work and aren't finished yet.
 
 You can join the (French) Discord Server of the Map and give me some suggestions, rate the Map, see more screens and more :
-[[​Minecraft Map 1.20 - SkyBlock Adventure - FR]](https://discord.com/invite/R53SRSnYGp)
+[[​Minecraft Map 1.20+ - SkyBlock Adventure - FR]](https://discord.com/invite/R53SRSnYGp)
 
 
 **[[DOWNLOAD MAP]](https://www.planetminecraft.com/project/skyblock-adventure-5927966/download/worldmap)**
