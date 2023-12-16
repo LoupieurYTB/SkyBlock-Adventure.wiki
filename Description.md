@@ -224,7 +224,7 @@ Displays the amount of damage inflicted on a mob being attacked. Displays the am
 
 For information, the Map isn't finished yet, there are some things that don't work and aren't finished yet.
 
-You can join the (French) Discord Server of the Map and give me some suggestions, rate the Map, see more screens and more :
+You can join the (French) Discord Server of the Map and give me some suggestions, rate the Map, see more images and more :
 [[​Minecraft Map 1.20+ - SkyBlock Adventure - FR]](https://discord.com/invite/R53SRSnYGp)
 
 
@@ -242,4 +242,4 @@ You can join the (French) Discord Server of the Map and give me some suggestions
 ![Image](https://user-images.githubusercontent.com/111313973/235362629-bc3cf6c9-ff80-42d4-b030-8a3e362e9f70.png)
 ![Image](https://user-images.githubusercontent.com/111313973/235362643-084cc3a1-dbf3-412a-8c44-9785d570f1ab.png)
 
-_More screens on the [Planet Minecraft post](https://www.planetminecraft.com/project/skyblock-adventure-5927966) and the [Discord Server](https://discord.com/invite/R53SRSnYGp)_
+_More images on the [Planet Minecraft post](https://www.planetminecraft.com/project/skyblock-adventure-5927966) and the [Discord Server](https://discord.com/invite/R53SRSnYGp)_
