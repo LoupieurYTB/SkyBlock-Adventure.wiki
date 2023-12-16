@@ -141,36 +141,36 @@ _(For admins)_ Display/Hide the deaths counter for all players
 **List of Datapacks**
 
 **SkyBlock Adventure**
-_(By [Loupieur](https://github.com/member/loupieur))_
+_(By [Loupieur](https://www.planetminecraft.com/member/loupieur))_
 It's the Datapack made just for the Map for the dimensions, the biomes, the bosses, the commands and other features.
 
 **Fun Items**
-_(By [Loupieur](https://github.com/member/loupieur))_
-[[​Link of the Datpack]](https://github.com/data-pack/fun-items)
+_(By [Loupieur](https://www.planetminecraft.com/member/loupieur))_
+[[​Link of the Datpack]](https://www.planetminecraft.com/data-pack/fun-items)
 _[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
 Add several Fun Items that can be used to make certain things or items that can be placed on the ground like a block, it's a good Datapack for Maps with combat but it's not really made for normal survival, unless there are more powerful special mobs.
 
 **More Crafts**
-_(By [Loupieur](https://github.com/member/loupieur))_
+_(By [Loupieur](https://www.planetminecraft.com/data-pack/more-crafts))_
 [[​Link of the Datpack]](https://github.com/data-pack/fun-items)
 Add lots of crafts that should be in the game, like crafts that have been removed, or logical, useful crafts... It's the best Datapack for crafts.
 
 **Infinity Gauntlet**
-_(By [KNKevin](https://github.com/member/knkevin))_
-[[​Link of the Datapack]](https://github.com/data-pack/infinity-gauntlet-5286070)
+_(By [KNKevin](https://www.planetminecraft.com/member/knkevin))_
+[[​Link of the Datapack]](https://www.planetminecraft.com/data-pack/infinity-gauntlet-5286070)
 _[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
 _(**Edited for the Map :** The Infinity Gauntlet/Thanos Gauntlet can&#39;t be made and the power of Time doesn&#39;t affect the boss Degeneration Overlord and his guards/body guards/door guard, the power of Reality turns Creepers into TNT, the power of Time also changes gamerules to stop certain things, the color of the team mind of the power of Mind is set to the default color instead of yellow)_
 Add the Infinity Gauntlet/Thanos Gauntlet, allows when placed in the secondary hand to select a toolbar slot to select an Infinity Gauntlet stone.
 
 **Blocks do damages**
-_(By [Loupieur](https://github.com/member/loupieur))_
-[[​Link of the Datapack]](https://github.com/data-pack/blocks-do-damages)
+_(By [Loupieur](https://www.planetminecraft.com/member/loupieur))_
+[[​Link of the Datapack]](https://www.planetminecraft.com/data-pack/blocks-do-damages)
 _[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
 Add a realistic touch to some of the blocks of the game by making them do damages, Stonecutters, Rose Bushes, Torches and Soul Torches and Pointed Dripstones do damage, Stonecutters do a lot of damage, Rose Bushes do damage only when you move in them, Iron Golems take about 70% less damage with Stonecutters, Rose Bushes and Pointed Dripstone.
 
 **AFK Protection**
-_(By [TheRedLion_](https://github.com/member/theredlion_) edited by [Loupieur](https://github.com/member/loupieur))_
-[[Link of the Datapack]](https://github.com/data-pack/afk-protection-6078935)
+_(By [TheRedLion_](https://www.planetminecraft.com/member/theredlion_) edited by [Loupieur](https://www.planetminecraft.com/member/loupieur))_
+[[Link of the Datapack]](https://www.planetminecraft.com/data-pack/afk-protection-6078935)
 Allows to put you in AFK Mode, which makes you invincible and prevents mobs from pushing you out of the way so you can relax when you're not there. When you're in combat (taking damage or attacking a mob), by default you have to wait 30 seconds before you can go back into AFK Mode, and when you don't move automatically, by default you'll be in AFK Mode after 30 seconds.
 
 **Dropped Items Glow**
@@ -178,34 +178,34 @@ _(**Edited for the Map :** To optimize Datapack for version 1.19.4+)_
 Makes all items thrown by a player luminous, so you know which items are loots and which belong to a player.
 
 **Better Bosses**
-_(By [CodingLegend0100](https://github.com/member/codinglegend0100))_
-[[Link of the Datapack]](https://github.com/data-pack/better-bosses)
+_(By [CodingLegend0100](https://www.planetminecraft.com/member/codinglegend0100))_
+[[Link of the Datapack]](https://www.planetminecraft.com/data-pack/better-bosses)
 Makes the Ender Dragon more complicated and time-consuming to defeat, it has 4 phases, it can make Dragon Fireballs appear everywhere and make End Crytals reappear.
 
 **Elytra Durability Warning**
-_(By [Oglop](https://github.com/member/oglop))_
-[[Link of the Datapack]](https://github.com/data-pack/elytra-armour-low-durability-warning)
+_(By [Oglop](https://www.planetminecraft.com/member/oglop))_
+[[Link of the Datapack]](https://www.planetminecraft.com/data-pack/elytra-armour-low-durability-warning)
 _(**Edited for the Map :** For only be alerted to durability of Elytra)_
 We'll be alerting you when our Elytra is equipped with more durability to prevent it from breaking without warning, falling over and dying.
 
 **Armored Elytra**
-_(By [Grant Gryczan](https://github.com/member/grant_gryczan))_
-[[Link of the Datapack]](https://github.com/data-pack/armored-elytra)
+_(By [Grant Gryczan](https://www.planetminecraft.com/member/grant_gryczan))_
+[[Link of the Datapack]](https://www.planetminecraft.com/data-pack/armored-elytra)
 Combine any breastplate with a pair of Elytra, putting all the attributes and enchantments of the breastplate into the Elytra. Throw a breastplate and Elytra onto an Anvil to combine them, and throw Elytra combined with a breastplate onto a Grindstone to separate the Elytra from the breastplate.
 
 **Better removing enchantments**
-_(By [Dadacx](https://github.com/member/dadacx))_
-[[Link of the Datapack]](https://github.com/data-pack/better-removing-enchantments)
+_(By [Dadacx](https://www.planetminecraft.com/member/dadacx))_
+[[Link of the Datapack]](https://www.planetminecraft.com/data-pack/better-removing-enchantments)
 Removes all enchantments from an item by throwing it onto a Grindstone with a book to put all enchantments into the book.
 
 **Undespawnable Named Items**
-_(By [MukiTanuki](https://github.com/member/mukitanuki))_
-[[Link of the Datapack]](https://github.com/data-pack/undespawnable-named-items-datapack)
+_(By [MukiTanuki](https://www.planetminecraft.com/member/mukitanuki))_
+[[Link of the Datapack]](https://www.planetminecraft.com/data-pack/undespawnable-named-items-datapack)
 Prevents renamed items from dispawning.
 
 **Damage Icons**
-_(By [User is sus](https://github.com/member/user_is_sus))_
-[[Link of the Datapack]](https://github.com/data-pack/damage-icons)
+_(By [User is sus](https://www.planetminecraft.com/member/user_is_sus))_
+[[Link of the Datapack]](https://www.planetminecraft.com/data-pack/damage-icons)
 Displays the amount of damage inflicted on a mob being attacked. Displays the amount of damage inflicted around the mob being attacked, and if attacked from a distance, displays the amount of damage inflicted in the action bar.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
