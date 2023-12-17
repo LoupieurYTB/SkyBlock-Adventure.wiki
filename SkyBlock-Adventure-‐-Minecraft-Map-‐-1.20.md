@@ -218,7 +218,7 @@ Displays the amount of damage inflicted on a mob being attacked. Displays the am
 
 /!\ In the map since there are a lot of Datapacks and mobs you can maybe lag but I can't change it too much otherwise it would change the gameplay of the map, but I advise you to use mods to optimize your game, like "Optifine". /!\
 
-/!\ Don't remove Datapacks from the "`datapacks`" folder of the Map folder. /!\
+/!\ Don't remove Datapacks from the "`datapacks`" folder of the Map folder and don't change gamerules. /!\
 
 /!\ You can add Datapacks (and Texture Packs goes with it) to the Map but make sure they don't break the Map functioning. /!\
 
