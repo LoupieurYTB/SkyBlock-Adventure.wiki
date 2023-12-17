@@ -49,8 +49,10 @@ On certain islands, you can find chests with items to collect, and there are isl
 - Kill the **Corruptor Devastator**
 - Kill the **Degeneration Overlord**
 - Go to the **Dark Realm**
-- Obtain as much Emerald as possible
-- Obtain all avalable Heads
+- Obtain as much Emeralds as possible
+- Obtain all Banner Patterns
+- Obtain all Armor Trims
+- Obtain all available Heads
 - Obtain all Music Discs
 - Be the most powerfull of **SkyBlock Adventure**
 
