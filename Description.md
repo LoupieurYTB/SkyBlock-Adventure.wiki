@@ -16,7 +16,7 @@ On certain islands, you can find chests with items to collect, and there are isl
 
 **How to play to the Map**
 
-**Step 1 :** You need to go to some Overworld's islands to collect some of the End Portal Frame required to go to the End.
+**Step 1 :** You need to go to some Overworld's islands to collect some of the End Portal Frames required to go to the End.
 
 **Step 2 :** Then go to the Nether, there's an portal ruin on an island which you can repair and use, go to all the islands to get another part of the End Portal Frames, then go to the Nether Burner boss dungeon, then to the boss room confront the boss to get the last 2 End Portal Frames.
 
