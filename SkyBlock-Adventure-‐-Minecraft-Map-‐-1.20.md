@@ -65,7 +65,7 @@ On certain islands, you can find chests with items to collect, and there are isl
 **Minecraft username	|	Discord username**
 Loupieur	                        **|**	Loupieur
 
-What is the Creator of the Map ?
+**What is the Creator of the Map ?**
 
 The Creator of the Map is the one who created the World itself, the one who invited people to help him make the Map, the one who has the Minecraft Server to make the Map with several people, the one who decides everything for the Map.
 
@@ -76,7 +76,7 @@ Loupieur	                        **|**	Loupieur
 Buinggamer	                **|**	Buinggamer
 po33		                **|**	moder309
 
-What are the Makers of the Map ?
+**What are the Makers of the Map ?**
 
 The Makers of the Map are the ones who built the things of the Map.
 
@@ -91,7 +91,7 @@ _ThatPolarBear\_	        **|**	SEWSHIIIII
 Cidroux	                        **|**	Cidroux
 Scordal	                        **|**	Scordal
 
-What are the Testers of the Map ?
+**What are the Testers of the Map ?**
 
 The Testers of the Map are those who have already played the Map in the test version, before it is completely finished.
 
