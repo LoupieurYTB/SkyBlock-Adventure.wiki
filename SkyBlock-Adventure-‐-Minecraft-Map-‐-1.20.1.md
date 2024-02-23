@@ -1,4 +1,4 @@
-**SkyBlock Adventure** is a Map for the version **1.20+** of Minecraft.
+**SkyBlock Adventure** is a Map for the version **1.20.1** of Minecraft.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -62,8 +62,8 @@ On certain islands, you can find chests with items to collect, and there are isl
 
 **Creator of the Map :**
 
-**Minecraft username	|	Discord username**
-Loupieur	                        **|**	Loupieur
+**Minecraft username | Discord username**
+Loupieur	                 **|** Loupieur
 
 **What is the Creator of the Map ?**
 
@@ -71,10 +71,10 @@ The Creator of the Map is the one who created the World itself, the one who invi
 
 **Makers of the Map :**
 
-**Minecraft usernames	|	Discord usernames**
-Loupieur	                        **|**	Loupieur
-Buinggamer	                **|**	Buinggamer
-po33		                **|**	moder309
+**Minecraft usernames | Discord usernames**
+Loupieur	                   **|** Loupieur
+Buinggamer	           **|** Buinggamer
+po33		           **|** moder309
 
 **What are the Makers of the Map ?**
 
@@ -82,14 +82,16 @@ The Makers of the Map are the ones who built the things of the Map.
 
 **Testers of the Map :**
 
-**Minecraft usernames	|	Discord usernames**
-Loupieur	                        **|**	Loupieur
-Buinggamer	                **|**	Buinggamer
-po33	                        **|**	moder309
-Waterteck	                **|**	Waterteck
-_ThatPolarBear\_	        **|**	SEWSHIIIII
-Cidroux	                        **|**	Cidroux
-Scordal	                        **|**	Scordal
+**Minecraft usernames | Discord usernames**
+Loupieur	                   **|**	Loupieur
+Buinggamer	           **|**	Buinggamer
+po33	                   **|**	moder309
+Waterteck	           **|**	Waterteck
+_ThatPolarBear\_	   **|**	SEWSHIIIII
+Cidroux	                   **|**	Cidroux
+Scordal	                   **|**	Scordal
+ptdrtesqui2	           **|**	lemeilleurpourlegaming_55033
+Damous45	           **|**	Damous45
 
 **What are the Testers of the Map ?**
 
@@ -103,7 +105,7 @@ The Testers of the Map are those who have already played the Map in the test ver
 **Step 2 :** Open the "`SkyBlock Adventure.ZIP`" of the "`SkyBlock Adventure - Map - 1.20.ZIP`"
 **Step 3 :** Open the "`SkyBlock Adventure.RAR`" of the "`SkyBlock Adventure.ZIP`" (can only be open with [WinRAR](https://www.win-rar.com/start.html?&L=10) or [7-Zip﻿](https://www.7-zip.org/download.html))
 **Step 4 :** Deposit the "`SkyBlock Adventure`" folder (of the "`SkyBlock Adventure.ZIP`" file and of the "`SkyBlock Adventure.RAR`" file) to the "`.minecraft/saves`" Minecraft folder (do Windows + R and put "%appdata%" then open the "`.minecraft`" folder)
-**Step 5 :** You can play now to the Map in Minecraft 1.20+ with another player !
+**Step 5 :** You can play now to the Map in Minecraft **1.20.1** with another player !
 
 **------------------------------------------------------------------------------------------------------------------------------------------**
 
@@ -123,19 +125,19 @@ Use "Armor Stands with arms" Texture Pack if you have put the "Armor Stands with
 
 **Commands**
 
-`trigger is` :
+/`trigger is` :
 Teleport you on the starting island _(in Overworld | X : 0 | Y : 0 | Z : 0)_
 
-`trigger give_back_fallen_in_void_things` :
+/`trigger give_back_fallen_in_void_things` :
 Enable/Disable the functionality to pickup back your items or Loyalty Tridents fallen into the void
 
-`trigger rejoin_msg` :
+/`trigger rejoin_msg` :
 Enable/Disable receiving a message when you rejoin the Map
 
-`trigger thrown_things_return_message` :
+/`trigger thrown_things_return_message` :
 Enable/Disable receving a message when you throw an item or Loyalty Trident in the void
 
-`function skyblock_adventure:display_deaths_counter` :
+/`function skyblock_adventure:display_deaths_counter` :
 _(For admins)_ Display/Hide the deaths counter for all players
 
 --------------------------------------------------------------------------------------------------------------------------------------------
@@ -156,12 +158,13 @@ Add several Fun Items that can be used to make certain things or items that can 
 _(By [Loupieur](https://www.planetminecraft.com/data-pack/more-crafts))_
 [[​Link of the Datapack]](https://github.com/data-pack/fun-items)
 Add lots of crafts that should be in the game, like crafts that have been removed, or logical, useful crafts... It's the best Datapack for crafts.
+(Disable then enable the Datapack after every launchings world so that vanilla crafts be modified and there are no problems (commands : /`datapack disable "file/(Datapack file name)"` and /`datapack enable "file/(Datapack file name)"`))
 
 **Infinity Gauntlet**
 _(By [KNKevin](https://www.planetminecraft.com/member/knkevin))_
 [[​Link of the Datapack]](https://www.planetminecraft.com/data-pack/infinity-gauntlet-5286070)
 _[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
-_(**Edited for the Map :** The Infinity Gauntlet/Thanos Gauntlet can&#39;t be made and the power of Time doesn&#39;t affect the boss Degeneration Overlord and his guards/body guards/door guard, the power of Reality turns Creepers into TNT, the power of Time also changes gamerules to stop certain things, the color of the team mind of the power of Mind is set to the default color instead of yellow)_
+_(**Edited for the Map :** The Infinity Gauntlet/Thanos Gauntlet can't be made and the power of Time doesn't affect the boss Degeneration Overlord and his guards/body guards/door guard, the power of Reality turns Creepers into TNT, the power of Time also changes gamerules to stop certain things, the color of the team mind of the power of Mind is set to the default color instead of yellow)_
 Add the Infinity Gauntlet/Thanos Gauntlet, allows when placed in the secondary hand to select a toolbar slot to select an Infinity Gauntlet stone.
 
 **Blocks do damages**
@@ -176,7 +179,7 @@ _(By [TheRedLion_](https://www.planetminecraft.com/member/theredlion_) edited by
 Allows to put you in AFK Mode, which makes you invincible and prevents mobs from pushing you out of the way so you can relax when you're not there. When you're in combat (taking damage or attacking a mob), by default you have to wait 30 seconds before you can go back into AFK Mode, and when you don't move automatically, by default you'll be in AFK Mode after 30 seconds.
 
 **Dropped Items Glow**
-_(**Edited for the Map :** To optimize Datapack for version 1.19.4+)_
+_(**Edited for the Map :** To optimize and simplify the Datapack for version 1.19.4+)_
 Makes all items thrown by a player luminous, so you know which items are loots and which belong to a player.
 
 **Better Bosses**
@@ -227,7 +230,7 @@ Displays the amount of damage inflicted on a mob being attacked. Displays the am
 For information, the Map isn't finished yet, there are some things that don't work and aren't finished yet.
 
 You can join the (French) Discord Server of the Map and give me some suggestions, rate the Map, see more images and more :
-[[​Minecraft Map 1.20+ - SkyBlock Adventure - FR]](https://discord.com/invite/R53SRSnYGp)
+[[​Minecraft Map 1.20.1 - SkyBlock Adventure - FR]](https://discord.com/invite/R53SRSnYGp)
 
 
 **[[DOWNLOAD MAP]](https://www.planetminecraft.com/project/skyblock-adventure-5927966/download/worldmap)**
