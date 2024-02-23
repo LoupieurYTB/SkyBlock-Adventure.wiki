@@ -2,7 +2,7 @@
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-**Explanation of the Map**
+# Explanation of the Map
 
 SkyBlock Adventure is a SkyBlock and Adventure Map designed for 2 players. 
 
@@ -14,7 +14,7 @@ On certain islands, you can find chests with items to collect, and there are isl
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-**How to play to the Map**
+# How to play to the Map
 
 **Step 1 :** You need to go to some Overworld's islands to collect some of the End Portal Frames required to go to the End.
 
@@ -30,7 +30,7 @@ On certain islands, you can find chests with items to collect, and there are isl
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-**List of Goals**
+# List of Goals
 
 - Make a Cobblestone Generator
 - Get Emerald
@@ -52,54 +52,58 @@ On certain islands, you can find chests with items to collect, and there are isl
 - Obtain as much Emeralds as possible
 - Obtain all Banner Patterns
 - Obtain all Armor Trims
-- Obtain all available Heads
+- Obtain all Pottery Sherds
 - Obtain all Music Discs
-- Be the most powerfull of **SkyBlock Adventure**
+- Obtain all available Heads
+- Be the most powerfull of SkyBlock Adventure
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-**Credits**
+# Credits
 
-**Creator of the Map :**
+## Creator of the Map :
 
-**Minecraft username | Discord username**
-Loupieur	                 **|** Loupieur
+| Minecraft username | Discord username |
+|--------|--------|
+| Loupieur | Loupieur |
 
-**What is the Creator of the Map ?**
+### What is the Creator of the Map ?
 
 The Creator of the Map is the one who created the World itself, the one who invited people to help him make the Map, the one who has the Minecraft Server to make the Map with several people, the one who decides everything for the Map.
 
-**Makers of the Map :**
+## Makers of the Map :
 
-**Minecraft usernames | Discord usernames**
-Loupieur	                   **|** Loupieur
-Buinggamer	           **|** Buinggamer
-po33		           **|** moder309
+| Minecraft usernames | Discord usernames |
+|--------|--------|
+| Loupieur | Loupieur |
+| Buinggamer | Buinggamer |
+| po33 | moder309 |
 
-**What are the Makers of the Map ?**
+### What are the Makers of the Map ?
 
 The Makers of the Map are the ones who built the things of the Map.
 
-**Testers of the Map :**
+## Testers of the Map :
 
-**Minecraft usernames | Discord usernames**
-Loupieur	                   **|**	Loupieur
-Buinggamer	           **|**	Buinggamer
-po33	                   **|**	moder309
-Waterteck	           **|**	Waterteck
-_ThatPolarBear\_	   **|**	SEWSHIIIII
-Cidroux	                   **|**	Cidroux
-Scordal	                   **|**	Scordal
-ptdrtesqui2	           **|**	lemeilleurpourlegaming_55033
-Damous45	           **|**	Damous45
+| Minecraft usernames | Discord usernames |
+|--------|--------|
+| Loupieur | Loupieur |
+| Buinggamer | Buinggamer |
+| po33 | moder309 |
+| Waterteck | Waterteck |
+| _ThatPolarBear\_ | SEWSHIIIII |
+| Cidroux | Cidroux |
+| Scordal | Scordal |
+| ptdrtesqui2 | lemeilleurpourlegaming_55033 |
+| Damous45 | Damous45 |
 
-**What are the Testers of the Map ?**
+### What are the Testers of the Map ?
 
 The Testers of the Map are those who have already played the Map in the test version, before it is completely finished.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-**Download**
+# Download
 
 **Step 1 :** Open the "`SkyBlock Adventure - Map - 1.20.ZIP`"
 **Step 2 :** Open the "`SkyBlock Adventure.ZIP`" of the "`SkyBlock Adventure - Map - 1.20.ZIP`"
@@ -123,7 +127,7 @@ Use "Armor Stands with arms" Texture Pack if you have put the "Armor Stands with
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-**Commands**
+# Commands
 
 /`trigger is` :
 Teleport you on the starting island _(in Overworld | X : 0 | Y : 0 | Z : 0)_
@@ -142,80 +146,80 @@ _(For admins)_ Display/Hide the deaths counter for all players
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-**List of Datapacks**
+# List of Datapacks
 
-**SkyBlock Adventure**
+### SkyBlock Adventure
 _(By [Loupieur](https://www.planetminecraft.com/member/loupieur))_
 It's the Datapack made just for the Map for the dimensions, the biomes, the bosses, the commands and other features.
 
-**Fun Items**
+### Fun Items
 _(By [Loupieur](https://www.planetminecraft.com/member/loupieur))_
 [[​Link of the Datapack]](https://www.planetminecraft.com/data-pack/fun-items)
 _[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
 Add several Fun Items that can be used to make certain things or items that can be placed on the ground like a block, it's a good Datapack for Maps with combat but it's not really made for normal survival, unless there are more powerful special mobs.
 
-**More Crafts**
+### More Crafts
 _(By [Loupieur](https://www.planetminecraft.com/data-pack/more-crafts))_
 [[​Link of the Datapack]](https://github.com/data-pack/fun-items)
 Add lots of crafts that should be in the game, like crafts that have been removed, or logical, useful crafts... It's the best Datapack for crafts.
 (Disable then enable the Datapack after every launchings world so that vanilla crafts be modified and there are no problems (commands : /`datapack disable "file/(Datapack file name)"` and /`datapack enable "file/(Datapack file name)"`))
 
-**Infinity Gauntlet**
+### Infinity Gauntlet
 _(By [KNKevin](https://www.planetminecraft.com/member/knkevin))_
 [[​Link of the Datapack]](https://www.planetminecraft.com/data-pack/infinity-gauntlet-5286070)
 _[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
 _(**Edited for the Map :** The Infinity Gauntlet/Thanos Gauntlet can't be made and the power of Time doesn't affect the boss Degeneration Overlord and his guards/body guards/door guard, the power of Reality turns Creepers into TNT, the power of Time also changes gamerules to stop certain things, the color of the team mind of the power of Mind is set to the default color instead of yellow)_
 Add the Infinity Gauntlet/Thanos Gauntlet, allows when placed in the secondary hand to select a toolbar slot to select an Infinity Gauntlet stone.
 
-**Blocks do damages**
+### Blocks do damages
 _(By [Loupieur](https://www.planetminecraft.com/member/loupieur))_
 [[​Link of the Datapack]](https://www.planetminecraft.com/data-pack/blocks-do-damages)
 _[Requires the Texture Pack available in the optional Texture Packs folder or in the Planet Minecraft post]_
 Add a realistic touch to some of the blocks of the game by making them do damages, Stonecutters, Rose Bushes, Torches and Soul Torches and Pointed Dripstones do damage, Stonecutters do a lot of damage, Rose Bushes do damage only when you move in them, Iron Golems take about 70% less damage with Stonecutters, Rose Bushes and Pointed Dripstone.
 
-**AFK Protection**
+### AFK Protection
 _(By [TheRedLion_](https://www.planetminecraft.com/member/theredlion_) edited by [Loupieur](https://www.planetminecraft.com/member/loupieur))_
 [[Link of the Datapack]](https://www.planetminecraft.com/data-pack/afk-protection-6078935)
 Allows to put you in AFK Mode, which makes you invincible and prevents mobs from pushing you out of the way so you can relax when you're not there. When you're in combat (taking damage or attacking a mob), by default you have to wait 30 seconds before you can go back into AFK Mode, and when you don't move automatically, by default you'll be in AFK Mode after 30 seconds.
 
-**Dropped Items Glow**
+### Dropped Items Glow
 _(**Edited for the Map :** To optimize and simplify the Datapack for version 1.19.4+)_
 Makes all items thrown by a player luminous, so you know which items are loots and which belong to a player.
 
-**Better Bosses**
+### Better Bosses
 _(By [CodingLegend0100](https://www.planetminecraft.com/member/codinglegend0100))_
 [[Link of the Datapack]](https://www.planetminecraft.com/data-pack/better-bosses)
 Makes the Ender Dragon more complicated and time-consuming to defeat, it has 4 phases, it can make Dragon Fireballs appear everywhere and make End Crytals reappear.
 
-**Elytra Durability Warning**
+### Elytra Durability Warning
 _(By [Oglop](https://www.planetminecraft.com/member/oglop))_
 [[Link of the Datapack]](https://www.planetminecraft.com/data-pack/elytra-armour-low-durability-warning)
 _(**Edited for the Map :** For only be alerted to durability of Elytra)_
 We'll be alerting you when our Elytra is equipped with more durability to prevent it from breaking without warning, falling over and dying.
 
-**Armored Elytra**
+### Armored Elytra
 _(By [Grant Gryczan](https://www.planetminecraft.com/member/grant_gryczan))_
 [[Link of the Datapack]](https://www.planetminecraft.com/data-pack/armored-elytra)
 Combine any breastplate with a pair of Elytra, putting all the attributes and enchantments of the breastplate into the Elytra. Throw a breastplate and Elytra onto an Anvil to combine them, and throw Elytra combined with a breastplate onto a Grindstone to separate the Elytra from the breastplate.
 
-**Better removing enchantments**
+### Better removing enchantments
 _(By [Dadacx](https://www.planetminecraft.com/member/dadacx))_
 [[Link of the Datapack]](https://www.planetminecraft.com/data-pack/better-removing-enchantments)
 Removes all enchantments from an item by throwing it onto a Grindstone with a book to put all enchantments into the book.
 
-**Undespawnable Named Items**
+### Undespawnable Named Items
 _(By [MukiTanuki](https://www.planetminecraft.com/member/mukitanuki))_
 [[Link of the Datapack]](https://www.planetminecraft.com/data-pack/undespawnable-named-items-datapack)
 Prevents renamed items from dispawning.
 
-**Damage Icons**
+### Damage Icons
 _(By [User is sus](https://www.planetminecraft.com/member/user_is_sus))_
 [[Link of the Datapack]](https://www.planetminecraft.com/data-pack/damage-icons)
 Displays the amount of damage inflicted on a mob being attacked. Displays the amount of damage inflicted around the mob being attacked, and if attacked from a distance, displays the amount of damage inflicted in the action bar.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-**/!\\ Warning /!\\**
+# /!\ Warning /!\
 
 /!\ Do not play the Map with the "Essentials" plugin on the Server you are playing on, Teleporters and effects given only in a certain dimension might not work. /!\
 
