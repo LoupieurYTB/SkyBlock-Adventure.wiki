@@ -55,7 +55,7 @@ On certain islands, you can find chests with items to collect, and there are isl
 - Obtain all Pottery Sherds
 - Obtain all Music Discs
 - Obtain all available Heads
-- Be the most powerfull of SkyBlock Adventure
+- Be the most powerfull of **SkyBlock Adventure**
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
